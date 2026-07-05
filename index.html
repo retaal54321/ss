@@ -1,0 +1,2089 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>عيادة د. صفاء علي | النساء والتوليد - السودان</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --primary: #e83e8c;
+      --primary-light: #f472b6;
+      --primary-dark: #d63384;
+      --primary-bg: #fdf2f8;
+      --secondary: #ec4899;
+      --gold: #d4a853;
+      --gold-bg: #fffbeb;
+      --success: #10b981;
+      --success-bg: #d1fae5;
+      --warning: #f59e0b;
+      --warning-bg: #fef3c7;
+      --danger: #ef4444;
+      --danger-bg: #fee2e2;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-hover: #f1f5f9;
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #94a3b8;
+      --border: #e2e8f0;
+      --border-light: #f1f5f9;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+      --shadow-md: 0 10px 15px rgba(0,0,0,0.08);
+      --radius: 16px;
+      --radius-lg: 20px;
+      --radius-xl: 24px;
+      --bottom-nav: 72px;
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+      --topbar-height: 60px;
+      --transition: 0.25s ease;
+    }
+
+    body {
+      font-family: 'Cairo', 'Tajawal', sans-serif;
+      background: #f0f4f8;
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      padding-bottom: calc(var(--bottom-nav) + 1.5rem + var(--safe-bottom));
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .app-shell {
+      width: 100%;
+      max-width: 500px;
+      min-height: 100vh;
+      background: var(--bg);
+      box-shadow: 0 25px 50px rgba(0,0,0,0.12);
+      overflow-x: hidden;
+      overflow-y: auto;
+    }
+
+    .topbar {
+      background: var(--surface);
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      height: var(--topbar-height);
+      border-bottom: 1px solid var(--border-light);
+      backdrop-filter: blur(20px);
+      background: rgba(255, 255, 255, 0.95);
+    }
+    
+    .topbar .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+    }
+    
+    .topbar .logo-icon {
+      width: 36px;
+      height: 36px;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      box-shadow: var(--shadow-sm);
+    }
+    
+    .topbar .actions {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    
+    .topbar .back-btn {
+      background: var(--surface-hover);
+      border: 1px solid var(--border);
+      color: var(--primary);
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      cursor: pointer;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .topbar .back-btn:active { transform: scale(0.93); }
+    
+    .topbar .icon-btn {
+      background: var(--surface-hover);
+      border: 1px solid var(--border);
+      color: var(--text);
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      cursor: pointer;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .topbar .icon-btn:active { transform: scale(0.93); }
+
+    .content {
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      padding-bottom: 2rem;
+      animation: fadeIn 0.3s ease;
+    }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .card {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      padding: 1.25rem;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border-light);
+      transition: var(--transition);
+    }
+    
+    .card:active { transform: scale(0.99); }
+    
+    .card.gradient-primary {
+      background: linear-gradient(135deg, var(--primary-bg) 0%, #fdf2f8 100%);
+      border-color: rgba(232, 62, 140, 0.15);
+    }
+    
+    .card.gradient-gold {
+      background: linear-gradient(135deg, var(--gold-bg) 0%, #fefce8 100%);
+      border-color: rgba(212, 168, 83, 0.2);
+    }
+    
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    
+    .card-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+    
+    .card-icon.pink { background: var(--primary-bg); color: var(--primary); }
+    .card-icon.gold { background: var(--gold-bg); color: var(--gold); }
+    .card-icon.green { background: var(--success-bg); color: var(--success); }
+    .card-icon.blue { background: #dbeafe; color: #2563eb; }
+    
+    .card h3 { font-size: 1rem; font-weight: 700; margin-bottom: 4px; }
+    .card .subtitle { color: var(--text-secondary); font-size: 0.75rem; }
+
+    /* ===== سلايدر الصور المتحركة (سكشن الصور) ===== */
+    .slider-container {
+      position: relative;
+      width: 100%;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      aspect-ratio: 16/9;
+      background: #1e293b;
+    }
+    
+    .slider-track {
+      display: flex;
+      transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      height: 100%;
+    }
+    
+    .slider-slide {
+      min-width: 100%;
+      height: 100%;
+      position: relative;
+      flex-shrink: 0;
+    }
+    
+    .slider-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    
+    .slider-slide .slide-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(transparent, rgba(0,0,0,0.75));
+      padding: 1.5rem 1rem 1rem;
+      color: white;
+    }
+    
+    .slider-slide .slide-overlay h3 {
+      font-size: 1rem;
+      font-weight: 700;
+    }
+    
+    .slider-slide .slide-overlay p {
+      font-size: 0.7rem;
+      opacity: 0.9;
+    }
+    
+    .slider-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(255,255,255,0.25);
+      backdrop-filter: blur(4px);
+      border: none;
+      color: white;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: var(--transition);
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .slider-btn:active { transform: translateY(-50%) scale(0.9); }
+    .slider-btn.prev { left: 10px; }
+    .slider-btn.next { right: 10px; }
+    
+    .slider-dots {
+      position: absolute;
+      bottom: 60px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 6px;
+      z-index: 10;
+    }
+    
+    .slider-dots .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.4);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    
+    .slider-dots .dot.active {
+      background: white;
+      width: 20px;
+      border-radius: 4px;
+    }
+
+    /* ===== الأزرار الشفافة على السلايدر ===== */
+    .slider-actions {
+      position: absolute;
+      bottom: 15px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 10px;
+      z-index: 10;
+      width: 90%;
+      justify-content: center;
+    }
+    
+    .slider-actions .slider-btn-action {
+      flex: 1;
+      max-width: 180px;
+      padding: 0.6rem 0.8rem;
+      border: 2px solid rgba(255, 255, 255, 0.6);
+      border-radius: 30px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: rgba(0, 0, 0, 0.35);
+      backdrop-filter: blur(4px);
+      color: white;
+      text-shadow: 0 1px 4px rgba(0,0,0,0.3);
+    }
+    
+    .slider-actions .slider-btn-action:active {
+      transform: scale(0.95);
+    }
+    
+    .slider-actions .btn-appointment {
+      border-color: rgba(232, 62, 140, 0.7);
+      color: white;
+    }
+    
+    .slider-actions .btn-appointment:hover {
+      background: rgba(232, 62, 140, 0.3);
+      border-color: var(--primary);
+    }
+    
+    .slider-actions .btn-online {
+      border-color: rgba(16, 185, 129, 0.7);
+      color: white;
+    }
+    
+    .slider-actions .btn-online:hover {
+      background: rgba(16, 185, 129, 0.3);
+      border-color: var(--success);
+    }
+
+    /* ============================================================
+       📅 سلايدر المؤتمرات - نفس طريقة سكشن الصور
+       ============================================================ */
+    .conference-slider-container {
+      position: relative;
+      width: 100%;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      aspect-ratio: 16/9;
+      background: #1e293b;
+    }
+    
+    .conference-slider-container .conf-track {
+      display: flex;
+      transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      height: 100%;
+    }
+    
+    .conference-slider-container .conf-slide {
+      min-width: 100%;
+      height: 100%;
+      position: relative;
+      flex-shrink: 0;
+    }
+    
+    .conference-slider-container .conf-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    
+    .conference-slider-container .conf-slide .conf-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(transparent, rgba(0,0,0,0.75));
+      padding: 1.5rem 1rem 1rem;
+      color: white;
+    }
+    
+    .conference-slider-container .conf-slide .conf-overlay h3 {
+      font-size: 1rem;
+      font-weight: 700;
+    }
+    
+    .conference-slider-container .conf-slide .conf-overlay p {
+      font-size: 0.7rem;
+      opacity: 0.9;
+    }
+    
+    .conference-slider-container .conf-slide .conf-overlay .conf-tag {
+      display: inline-block;
+      background: rgba(232, 62, 140, 0.8);
+      padding: 0.15rem 0.7rem;
+      border-radius: 20px;
+      font-size: 0.6rem;
+      font-weight: 600;
+      margin-top: 4px;
+    }
+    
+    .conf-slider-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(255,255,255,0.25);
+      backdrop-filter: blur(4px);
+      border: none;
+      color: white;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: var(--transition);
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .conf-slider-btn:active { transform: translateY(-50%) scale(0.9); }
+    .conf-slider-btn.prev-conf { left: 10px; }
+    .conf-slider-btn.next-conf { right: 10px; }
+    
+    .conf-slider-dots {
+      position: absolute;
+      bottom: 60px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 6px;
+      z-index: 10;
+    }
+    
+    .conf-slider-dots .cdot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.4);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    
+    .conf-slider-dots .cdot.active {
+      background: white;
+      width: 20px;
+      border-radius: 4px;
+    }
+
+    /* ===== فيديو في سلايدر المؤتمرات ===== */
+    .conf-slide .conf-video-wrapper {
+      width: 100%;
+      height: 100%;
+      position: relative;
+    }
+    
+    .conf-slide .conf-video-wrapper video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    
+    .conf-slide .conf-video-wrapper .video-play-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: rgba(255,255,255,0.2);
+      backdrop-filter: blur(4px);
+      border: none;
+      color: white;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      font-size: 2rem;
+      cursor: pointer;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 5;
+    }
+    
+    .conf-slide .conf-video-wrapper .video-play-btn:active {
+      transform: translate(-50%, -50%) scale(0.9);
+    }
+    
+    .conf-slide .conf-video-wrapper .video-play-btn:hover {
+      background: rgba(232, 62, 140, 0.6);
+    }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+    .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0.5rem; }
+
+    .service-card {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      padding: 1rem 0.75rem;
+      text-align: center;
+      cursor: pointer;
+      transition: var(--transition);
+      border: 1px solid var(--border-light);
+    }
+    
+    .service-card:active { transform: scale(0.95); }
+    .service-card .service-icon { font-size: 1.8rem; margin-bottom: 0.5rem; }
+    .service-card .service-name { font-size: 0.75rem; font-weight: 600; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 0.85rem 1.5rem;
+      border-radius: 12px;
+      border: none;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: var(--transition);
+      width: 100%;
+    }
+    
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: white;
+    }
+    
+    .btn-success {
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: white;
+    }
+    
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--primary);
+      color: var(--primary);
+    }
+    
+    .btn-danger {
+      background: linear-gradient(135deg, #ef4444, #dc2626);
+      color: white;
+    }
+    
+    .btn-sm { padding: 0.55rem 1rem; font-size: 0.8rem; width: auto; }
+    .btn:active { transform: scale(0.96); }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 0.25rem 0.7rem;
+      border-radius: 20px;
+      font-size: 0.65rem;
+      font-weight: 700;
+    }
+    .badge-pink { background: var(--primary-bg); color: var(--primary-dark); }
+    .badge-gold { background: var(--gold-bg); color: var(--gold); }
+    .badge-green { background: var(--success-bg); color: var(--success); }
+    .badge-blue { background: #dbeafe; color: #2563eb; }
+
+    .section-title {
+      font-size: 1rem;
+      font-weight: 800;
+      margin: 0.5rem 0 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .section-title::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    .collapsible-header {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: white;
+      padding: 1rem 1.25rem;
+      border-radius: var(--radius);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+    .collapsible-header:active { transform: scale(0.99); }
+    
+    .collapsible-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.5s ease-out;
+      background: var(--surface);
+      border-radius: var(--radius);
+      margin-top: 0.5rem;
+    }
+    .collapsible-content.open { max-height: 2000px; }
+    .collapsible-content-inner { padding: 1.25rem; }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+      margin-top: 1rem;
+    }
+    .info-card {
+      background: var(--surface-hover);
+      border-radius: var(--radius);
+      padding: 1rem;
+      border: 1px solid var(--border-light);
+    }
+    .info-card h4 { font-size: 0.85rem; font-weight: 700; color: var(--primary); margin-bottom: 0.5rem; }
+    .info-card p { font-size: 0.7rem; color: var(--text-secondary); }
+
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 500px;
+      background: rgba(255, 255, 255, 0.95);
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      height: var(--bottom-nav);
+      box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.06);
+      border-top: 1px solid rgba(0, 0, 0, 0.04);
+      z-index: 100;
+      padding-bottom: var(--safe-bottom);
+      backdrop-filter: blur(20px);
+    }
+    
+    .nav-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      color: var(--text-muted);
+      font-size: 0.6rem;
+      font-weight: 600;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 0.35rem 0.8rem;
+      border-radius: 12px;
+      position: relative;
+    }
+    .nav-item.active { color: var(--primary); }
+    .nav-item.active::after { content: ''; position: absolute; bottom: -4px; width: 20px; height: 3px; background: var(--primary); border-radius: 0 0 4px 4px; }
+    .nav-item .nav-icon { font-size: 1.2rem; }
+
+    .toast-container {
+      position: fixed;
+      bottom: calc(var(--bottom-nav) + 20px);
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 200;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      align-items: center;
+      pointer-events: none;
+    }
+    
+    .toast {
+      background: #1e293b;
+      color: white;
+      padding: 0.75rem 1.25rem;
+      border-radius: 50px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      pointer-events: auto;
+      animation: toastIn 0.4s ease;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .toast.success { background: #059669; }
+    .toast.error { background: #dc2626; }
+    .toast.warning { background: #d97706; }
+    @keyframes toastIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .form-input {
+      width: 100%;
+      padding: 0.8rem;
+      border-radius: 12px;
+      border: 2px solid var(--border);
+      background: var(--surface);
+      font-size: 0.85rem;
+      margin-bottom: 0.75rem;
+    }
+    .form-input:focus { border-color: var(--primary-light); outline: none; }
+    label { font-size: 0.8rem; font-weight: 600; display: block; margin-bottom: 0.25rem; }
+
+    .video-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      overflow: hidden;
+      cursor: pointer;
+      border: 1px solid var(--border-light);
+    }
+    .video-card:active { transform: scale(0.98); }
+    .video-thumb { height: 140px; background: linear-gradient(135deg, var(--primary-bg), var(--secondary-bg)); display: flex; align-items: center; justify-content: center; }
+    .video-info { padding: 0.75rem; }
+    .video-info h4 { font-size: 0.8rem; font-weight: 700; }
+
+    .modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.8);
+      z-index: 1000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+    .modal-overlay.active { display: flex; }
+    .modal-content {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      width: 90%;
+      max-width: 400px;
+      overflow: hidden;
+      animation: fadeIn 0.3s ease;
+    }
+    .modal-header {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: white;
+      padding: 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .modal-body { padding: 1.25rem; }
+    .modal-close { cursor: pointer; font-size: 1.2rem; }
+
+    .whatsapp-float {
+      position: fixed;
+      bottom: calc(var(--bottom-nav) + 20px);
+      right: 20px;
+      width: 50px;
+      height: 50px;
+      background: linear-gradient(135deg, #25d366, #128C7E);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.5rem;
+      box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+      z-index: 99;
+      cursor: pointer;
+    }
+    .whatsapp-float:active { transform: scale(0.9); }
+
+    .full-content { display: none; margin-top: 0.75rem; }
+    .full-content.show { display: block; }
+
+    .booking-number {
+      display: inline-block;
+      background: var(--primary);
+      color: white;
+      padding: 0.25rem 0.75rem;
+      border-radius: 20px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    /* ===== أقسام العيادات ===== */
+    .clinic-section {
+      border-radius: var(--radius-lg);
+      padding: 1.25rem;
+      border: 2px solid var(--border-light);
+      transition: var(--transition);
+    }
+    .clinic-section:active { transform: scale(0.99); }
+    .clinic-section.section-1 { border-color: #dbeafe; background: #f0f7ff; }
+    .clinic-section.section-2 { border-color: #d1fae5; background: #f0fdf4; }
+    .clinic-section .clinic-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .clinic-section .clinic-header .clinic-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+    .clinic-section .clinic-header .clinic-icon.blue { background: #dbeafe; color: #2563eb; }
+    .clinic-section .clinic-header .clinic-icon.green { background: #d1fae5; color: #059669; }
+    .clinic-section .clinic-name { font-size: 1rem; font-weight: 700; }
+    .clinic-section .clinic-details { font-size: 0.75rem; color: var(--text-secondary); line-height: 1.6; }
+    .clinic-section .clinic-contact {
+      margin-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .clinic-section .clinic-contact a {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 0.25rem 0.7rem;
+      border-radius: 20px;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+    .clinic-section .clinic-contact a:active { transform: scale(0.95); }
+    .clinic-section .clinic-contact .phone-link { background: #dbeafe; color: #2563eb; }
+    .clinic-section .clinic-contact .whatsapp-link { background: #d1fae5; color: #059669; }
+    .clinic-section .clinic-schedule {
+      font-size: 0.7rem;
+      font-weight: 600;
+      margin-top: 6px;
+      padding: 0.3rem 0.7rem;
+      border-radius: 12px;
+      display: inline-block;
+    }
+    .clinic-section .clinic-schedule.morning { background: #fef3c7; color: #d97706; }
+    .clinic-section .clinic-schedule.evening { background: #e0e7ff; color: #4f46e5; }
+
+    .dark-mode {
+      --bg: #1e293b;
+      --surface: #334155;
+      --text: #f1f5f9;
+      --text-secondary: #cbd5e1;
+      --border: #475569;
+      --border-light: #475569;
+      --surface-hover: #475569;
+    }
+    body.dark-mode { background: #0f172a; }
+    .dark-mode .clinic-section.section-1 { background: #1e293b; border-color: #3b82f6; }
+    .dark-mode .clinic-section.section-2 { background: #1e293b; border-color: #10b981; }
+
+    @media (max-width: 380px) {
+      .grid-2 { grid-template-columns: 1fr; }
+      .content { padding: 0.75rem; }
+      .slider-actions .slider-btn-action {
+        font-size: 0.65rem;
+        padding: 0.5rem 0.6rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== حاوية الإشعارات ===== -->
+<div class="toast-container" id="toastContainer"></div>
+
+<!-- ===== التطبيق الرئيسي ===== -->
+<div class="app-shell" id="appShell">
+  
+  <!-- الشريط العلوي -->
+  <div class="topbar">
+    <div class="logo">
+      <div class="logo-icon"><i class="fas fa-female"></i></div>
+      <span id="topTitle">عيادة د. صفاء</span>
+    </div>
+    <div class="actions">
+      <button class="back-btn" id="backButton" style="display: none;" onclick="goBack()"><i class="fas fa-arrow-right"></i></button>
+      <button class="icon-btn" onclick="toggleDarkMode()"><i class="fas fa-moon" id="darkModeIcon"></i></button>
+    </div>
+  </div>
+  
+  <!-- المحتوى الرئيسي -->
+  <div class="content" id="mainContent"></div>
+  
+  <!-- القائمة السفلية -->
+  <div class="bottom-nav">
+    <button class="nav-item active" data-page="home"><span class="nav-icon"><i class="fas fa-home"></i></span><span>الرئيسية</span></button>
+    <button class="nav-item" data-page="online"><span class="nav-icon"><i class="fas fa-video"></i></span><span>كشف أون لاين</span></button>
+    <button class="nav-item" data-page="services"><span class="nav-icon"><i class="fas fa-stethoscope"></i></span><span>الخدمات</span></button>
+    <button class="nav-item" data-page="profile"><span class="nav-icon"><i class="fas fa-user-circle"></i></span><span>حسابي</span></button>
+  </div>
+</div>
+
+<!-- ===== نافذة تشغيل الفيديو ===== -->
+<div id="videoModal" class="modal-overlay">
+  <div class="modal-content">
+    <div class="modal-header"><span class="modal-close" onclick="closeVideoModal()"><i class="fas fa-times"></i></span><span>تشغيل الفيديو</span></div>
+    <div class="modal-body">
+      <video id="modalVideo" controls style="width:100%; border-radius:12px;">
+        <source src="https://assets.mixkit.co/videos/preview/mixkit-female-doctor-explaining-a-medical-procedure-32641-large.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</div>
+
+<!-- ===== نوافذ تسجيل الدخول والتسجيل ===== -->
+<div id="loginModal" class="modal-overlay">
+  <div class="modal-content">
+    <div class="modal-header"><span class="modal-close" onclick="closeLoginModal()"><i class="fas fa-times"></i></span><span><i class="fab fa-whatsapp"></i> تسجيل الدخول</span></div>
+    <div class="modal-body">
+      <label>رقم الواتساب</label>
+      <input type="tel" id="loginPhone" class="form-input" placeholder="مثال: 912345678">
+      <label>كلمة المرور</label>
+      <input type="password" id="loginPassword" class="form-input" placeholder="كلمة المرور">
+      <button class="btn btn-primary" onclick="handleLogin()">دخول</button>
+      <div style="text-align:center; margin-top:0.75rem;">
+        <span onclick="showForgotPassword()" style="color:var(--primary); font-size:0.7rem; cursor:pointer;">نسيت كلمة المرور؟</span>
+      </div>
+      <p style="text-align:center; margin-top:0.75rem; font-size:0.75rem;">ليس لديك حساب؟ <span onclick="showRegister()" style="color:var(--primary); font-weight:700; cursor:pointer;">إنشاء حساب</span></p>
+    </div>
+  </div>
+</div>
+
+<div id="registerModal" class="modal-overlay">
+  <div class="modal-content">
+    <div class="modal-header"><span class="modal-close" onclick="closeRegisterModal()"><i class="fas fa-times"></i></span><span><i class="fab fa-whatsapp"></i> حساب جديد</span></div>
+    <div class="modal-body">
+      <label>الاسم الكامل</label>
+      <input type="text" id="regName" class="form-input" placeholder="الاسم الكامل">
+      <label>رقم الواتساب</label>
+      <input type="tel" id="regPhone" class="form-input" placeholder="مثال: 912345678">
+      <label>كلمة المرور</label>
+      <input type="password" id="regPassword" class="form-input" placeholder="كلمة المرور (4 أحرف)">
+      <label>تأكيد كلمة المرور</label>
+      <input type="password" id="regConfirmPassword" class="form-input" placeholder="تأكيد كلمة المرور">
+      <button class="btn btn-primary" onclick="handleRegister()">إنشاء حساب</button>
+      <p style="text-align:center; margin-top:0.75rem; font-size:0.75rem;">لديك حساب؟ <span onclick="showLogin()" style="color:var(--primary); font-weight:700; cursor:pointer;">تسجيل دخول</span></p>
+    </div>
+  </div>
+</div>
+
+<div id="forgotModal" class="modal-overlay">
+  <div class="modal-content">
+    <div class="modal-header"><span class="modal-close" onclick="closeForgotModal()"><i class="fas fa-times"></i></span><span>استعادة كلمة المرور</span></div>
+    <div class="modal-body">
+      <label>رقم الواتساب المسجل</label>
+      <input type="tel" id="forgotPhone" class="form-input" placeholder="مثال: 912345678">
+      <p class="subtitle" style="margin-bottom:0.75rem; text-align:center;">سيتم إرسال كلمة مرور جديدة عبر واتساب</p>
+      <button class="btn btn-primary" onclick="handleForgotPassword()">إرسال كلمة مرور جديدة</button>
+      <p style="text-align:center; margin-top:0.75rem; font-size:0.75rem;">تذكرت كلمة المرور؟ <span onclick="showLogin()" style="color:var(--primary); font-weight:700; cursor:pointer;">تسجيل دخول</span></p>
+    </div>
+  </div>
+</div>
+
+<!-- ===== زر واتساب العائم ===== -->
+<div class="whatsapp-float" onclick="openWhatsApp()"><i class="fab fa-whatsapp"></i></div>
+
+<script>
+// ================================================================
+// 📦 البيانات المخزنة محلياً
+// ================================================================
+
+let users = JSON.parse(localStorage.getItem('safaa_users')) || [];
+let currentUser = JSON.parse(localStorage.getItem('safaa_currentUser')) || null;
+let onlineBookings = JSON.parse(localStorage.getItem('safaa_online_bookings')) || [];
+let directBookings = JSON.parse(localStorage.getItem('safaa_direct_bookings')) || [];
+let currentPage = 'home';
+let pageHistory = ['home'];
+let sliderInterval = null;
+let confSliderInterval = null;
+
+// ================================================================
+// 🔢 دوال أرقام الحجز
+// ================================================================
+
+function getNextBookingNumber() {
+  let lastNumber = localStorage.getItem('safaa_last_booking_number') || '0';
+  let nextNumber = parseInt(lastNumber) + 1;
+  localStorage.setItem('safaa_last_booking_number', nextNumber.toString());
+  return nextNumber;
+}
+
+function formatBookingNumber(num) {
+  return 'SD-' + num.toString().padStart(5, '0');
+}
+
+// ================================================================
+// 🏥 بيانات العيادات
+// ================================================================
+
+const clinicDays = {
+  'الندى': {
+    days: [6, 1, 3],
+    daysNames: ['السبت', 'الإثنين', 'الأربعاء'],
+    phone: '249996705573',
+    name: 'مستشفى الندى - أمدرمان حي العمدة'
+  },
+  'التهامي': {
+    days: [0, 2],
+    daysNames: ['الأحد', 'الثلاثاء'],
+    phone: '249124798633',
+    name: 'مستشفى التهامي - شارع الوادي أفة 30'
+  }
+};
+
+function getDayName(dayIndex) {
+  const names = ['الأحد', 'الإثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
+  return names[dayIndex];
+}
+
+function isDayAvailable(clinicType, date) {
+  const d = new Date(date);
+  const day = d.getDay();
+  const clinic = clinicDays[clinicType];
+  if (!clinic) return false;
+  return clinic.days.includes(day);
+}
+
+function getAvailableDays(clinicType) {
+  const clinic = clinicDays[clinicType];
+  if (!clinic) return [];
+  return clinic.daysNames;
+}
+
+// ================================================================
+// 💬 دوال الإشعارات
+// ================================================================
+
+function toast(msg, type) {
+  type = type || 'info';
+  let container = document.getElementById('toastContainer');
+  let t = document.createElement('div');
+  t.className = 'toast ' + type;
+  t.innerHTML = '<i class="fas fa-' + (type === 'success' ? 'check-circle' : type === 'error' ? 'times-circle' : type === 'warning' ? 'exclamation-triangle' : 'info-circle') + '"></i> ' + msg;
+  container.appendChild(t);
+  setTimeout(() => { t.style.opacity = '0'; setTimeout(() => t.remove(), 300); }, 4000);
+}
+
+function saveData() {
+  localStorage.setItem('safaa_users', JSON.stringify(users));
+  localStorage.setItem('safaa_currentUser', JSON.stringify(currentUser));
+  localStorage.setItem('safaa_online_bookings', JSON.stringify(onlineBookings));
+  localStorage.setItem('safaa_direct_bookings', JSON.stringify(directBookings));
+}
+
+function formatPhone(phone) {
+  return phone.replace(/\D/g, '').replace(/^0+/, '');
+}
+
+// ================================================================
+// 🔙 دوال التنقل
+// ================================================================
+
+function goBack() {
+  if (pageHistory.length > 1) {
+    pageHistory.pop();
+    let previousPage = pageHistory[pageHistory.length - 1];
+    navigate(previousPage);
+  } else {
+    navigate('home');
+  }
+}
+
+function updateBackButton() {
+  let backBtn = document.getElementById('backButton');
+  if (backBtn) {
+    if (pageHistory.length > 1 && currentPage !== 'home') {
+      backBtn.style.display = 'flex';
+    } else {
+      backBtn.style.display = 'none';
+    }
+  }
+}
+
+// ================================================================
+// 🔐 دوال تسجيل الدخول
+// ================================================================
+
+function showLogin() { 
+  document.getElementById('loginModal').classList.add('active');
+}
+function closeLoginModal() { document.getElementById('loginModal').classList.remove('active'); }
+function showRegister() { 
+  document.getElementById('registerModal').classList.add('active');
+  closeLoginModal();
+}
+function closeRegisterModal() { document.getElementById('registerModal').classList.remove('active'); }
+function showForgotPassword() {
+  document.getElementById('forgotModal').classList.add('active');
+  closeLoginModal();
+}
+function closeForgotModal() { document.getElementById('forgotModal').classList.remove('active'); }
+
+function handleLogin() {
+  let phone = formatPhone(document.getElementById('loginPhone').value);
+  let password = document.getElementById('loginPassword').value;
+  let user = users.find(u => u.phone === phone && u.password === password);
+  if (user) {
+    currentUser = { id: user.id, name: user.name, phone: user.phone };
+    localStorage.setItem('safaa_currentUser', JSON.stringify(currentUser));
+    toast('مرحباً ' + user.name + '! تم تسجيل الدخول بنجاح', 'success');
+    closeLoginModal();
+    updateUIForUser();
+    navigate('profile');
+  } else {
+    toast('رقم الواتساب أو كلمة المرور غير صحيحة', 'error');
+  }
+}
+
+function handleRegister() {
+  let name = document.getElementById('regName').value.trim();
+  let phone = formatPhone(document.getElementById('regPhone').value);
+  let password = document.getElementById('regPassword').value;
+  let confirm = document.getElementById('regConfirmPassword').value;
+  
+  if (!name) { toast('يرجى إدخال الاسم الكامل', 'error'); return; }
+  if (!phone || phone.length < 9) { toast('يرجى إدخال رقم واتساب صحيح', 'error'); return; }
+  if (password.length < 4) { toast('كلمة المرور يجب أن تكون 4 أحرف على الأقل', 'error'); return; }
+  if (password !== confirm) { toast('كلمة المرور غير متطابقة', 'error'); return; }
+  if (users.some(u => u.phone === phone)) { toast('رقم الواتساب مسجل مسبقاً', 'error'); return; }
+  
+  let newUser = { id: users.length + 1, name, phone, password };
+  users.push(newUser);
+  currentUser = { id: newUser.id, name: newUser.name, phone: newUser.phone };
+  saveData();
+  toast('أهلاً بك ' + name + '! تم إنشاء حسابك بنجاح', 'success');
+  closeRegisterModal();
+  updateUIForUser();
+  navigate('profile');
+}
+
+function handleForgotPassword() {
+  let phone = formatPhone(document.getElementById('forgotPhone').value);
+  let user = users.find(u => u.phone === phone);
+  if (!user) { toast('رقم الواتساب غير مسجل', 'error'); return; }
+  
+  let newPassword = Math.random().toString(36).substring(2, 8);
+  user.password = newPassword;
+  saveData();
+  
+  let message = '👋 عزيزتي ' + user.name + '،\n\n🔐 تم إعادة تعيين كلمة المرور لحسابك.\n✨ كلمة المرور الجديدة: ' + newPassword + '\n\nشكراً لثقتك 💚';
+  window.open('https://wa.me/249' + phone + '?text=' + encodeURIComponent(message), '_blank');
+  toast('✅ تم إرسال كلمة المرور الجديدة إلى واتساب', 'success');
+  closeForgotModal();
+  showLogin();
+}
+
+function logout() {
+  currentUser = null;
+  localStorage.removeItem('safaa_currentUser');
+  toast('تم تسجيل الخروج', 'info');
+  updateUIForUser();
+  navigate('home');
+}
+
+function updateUIForUser() {
+  let title = document.getElementById('topTitle');
+  if (currentUser) title.innerHTML = 'مرحباً ' + currentUser.name.split(' ')[0] + ' 👋';
+  else title.innerHTML = 'عيادة د. صفاء';
+}
+
+// ================================================================
+// 🧭 نظام التنقل بين الصفحات
+// ================================================================
+
+function navigate(page, addToHistory = true) {
+  if (addToHistory && page !== currentPage) {
+    pageHistory.push(page);
+  }
+  currentPage = page;
+  updateBackButton();
+  
+  let content = document.getElementById('mainContent');
+  let title = document.getElementById('topTitle');
+  
+  if (page === 'home') { title.innerHTML = 'عيادة د. صفاء'; renderHome(); }
+  else if (page === 'online') { title.innerHTML = 'كشف أون لاين'; renderOnline(); }
+  else if (page === 'services') { title.innerHTML = 'خدماتنا'; renderServices(); }
+  else if (page === 'profile') { title.innerHTML = 'حسابي'; renderProfile(); }
+  else if (page === 'appointment') { title.innerHTML = 'اختر العيادة'; renderAppointmentList(); }
+  else if (page === 'appointment-1') { title.innerHTML = 'حجز - مستشفى الندى'; renderClinicBooking('الندى'); }
+  else if (page === 'appointment-2') { title.innerHTML = 'حجز - مستشفى التهامي'; renderClinicBooking('التهامي'); }
+  else if (page === 'videos') { title.innerHTML = 'مكتبة الفيديوهات'; renderVideos(); }
+  else if (page === 'blog') { title.innerHTML = 'المدونة'; renderBlog(); }
+  else if (page === 'news') { title.innerHTML = 'الأخبار'; renderNews(); }
+  else if (page === 'consultation') { title.innerHTML = 'الاستشارات الطبية'; renderServiceDetail('الاستشارات الطبية', 'نقدم استشارات طبية شاملة في مجال النساء والتوليد تشمل استشارات ما قبل الحمل، متابعة الحمل، استشارات الخصوبة والعقم، تشخيص وعلاج الأمراض النسائية.'); }
+  else if (page === 'ultrasound') { title.innerHTML = 'الموجات الصوتية'; renderServiceDetail('الموجات الصوتية (السونار)', 'نقدم فحوصات دقيقة باستخدام أحدث أجهزة السونار: سونار الحمل العادي (2D)، سونار ثلاثي الأبعاد (3D)، سونار رباعي الأبعاد (4D)، وسونار دوبلر.'); }
+  else if (page === 'pregnancy') { title.innerHTML = 'خدمات الحمل'; renderServiceDetail('خدمات الحمل', 'رعاية شاملة خلال فترة الحمل: متابعة شهرية، فحوصات الدم والبول، السونار الدوري، نصائح غذائية، وتحضير للولادة.'); }
+  else if (page === 'ivf') { title.innerHTML = 'التلقيح الصناعي'; renderServiceDetail('التلقيح الصناعي (IVF)', 'حلول فعالة لعلاج العقم: تقييم شامل، تحفيز المبيضين، سحب البويضات وتلقيحها، زراعة الأجنة.'); }
+  else if (page === 'delivery') { title.innerHTML = 'الولادة'; renderServiceDetail('خدمات الولادة', 'ولادة طبيعية أو قيصرية بإشراف الدكتورة، متابعة ما قبل الولادة، ورعاية ما بعد الولادة.'); }
+  else if (page === 'icsi') { title.innerHTML = 'الحقن المجهري'; renderServiceDetail('الحقن المجهري (ICSI)', 'تقنية متقدمة لعلاج العقم عند الرجال: حقن حيوان منوي واحد مباشرة في البويضة.'); }
+  else if (page === 'critical-pregnancy') { title.innerHTML = 'الحمل الحرج'; renderServiceDetail('الحمل الحرج', 'رعاية متخصصة للحوامل ذوات الخطورة العالية: تسمم الحمل، سكري الحمل، الحمل بتوأم.'); }
+  else if (page === 'laparoscopy') { title.innerHTML = 'جراحة المناظير'; renderServiceDetail('جراحة المناظير', 'عمليات جراحية طفيفة التوغل: استئصال الأورام الليفية، علاج الانتباذ البطاني الرحمي.'); }
+  else if (page === 'postpartum') { title.innerHTML = 'الرعاية بعد الولادة'; renderServiceDetail('الرعاية ما بعد الولادة', 'دعم طبي ونفسي: متابعة تعافي الأم، نصائح للرضاعة، ودعم نفسي.'); }
+  else if (page === 'fetal-clinic') { title.innerHTML = 'عيادة طب الجنين'; renderServiceDetail('عيادة طب الجنين', 'تشخيص وعلاج مشاكل الجنين: سونار متقدم، فحوصات جينات، بزل السلى.'); }
+  else if (page === 'education') { title.innerHTML = 'التثقيف والتوجيه'; renderServiceDetail('التثقيف والتوجيه', 'برامج توعوية: ورش عمل، محاضرات عن سرطان الثدي، دورات تحضير للولادة.'); }
+  
+  updateBottomNav();
+  window.scrollTo(0, 0);
+}
+
+function updateBottomNav() {
+  let btns = document.querySelectorAll('.nav-item');
+  btns.forEach(btn => {
+    let btnPage = btn.getAttribute('data-page');
+    btn.classList.remove('active');
+    if ((currentPage === 'home' && btnPage === 'home') ||
+        (currentPage === 'online' && btnPage === 'online') ||
+        (currentPage === 'services' && btnPage === 'services') ||
+        (currentPage === 'profile' && btnPage === 'profile')) {
+      btn.classList.add('active');
+    }
+  });
+}
+
+function renderServiceDetail(title, description) {
+  let content = document.getElementById('mainContent');
+  content.innerHTML = `
+    <div class="card gradient-primary">
+      <div class="card-header">
+        <div class="card-icon pink"><i class="fas fa-stethoscope"></i></div>
+        <div><h3>${title}</h3><p class="subtitle">خدمة طبية متخصصة</p></div>
+      </div>
+    </div>
+    <div class="card"><p>${description}</p><button class="btn btn-primary" style="margin-top:1rem;" onclick="navigate('appointment')"><i class="fas fa-calendar-check"></i> احجز موعداً الآن</button></div>
+  `;
+}
+
+// ================================================================
+// 🖼️ دوال السلايدر
+// ================================================================
+
+function initSlider() {
+  const track = document.getElementById('sliderTrack');
+  const slides = document.querySelectorAll('.slider-slide');
+  const dots = document.querySelectorAll('.dot');
+  const prevBtn = document.getElementById('sliderPrev');
+  const nextBtn = document.getElementById('sliderNext');
+  let currentIndex = 0;
+  const totalSlides = slides.length;
+
+  function goToSlide(index) {
+    if (index < 0) index = totalSlides - 1;
+    if (index >= totalSlides) index = 0;
+    currentIndex = index;
+    track.style.transform = `translateX(-${index * 100}%)`;
+    dots.forEach((dot, i) => {
+      dot.classList.toggle('active', i === index);
+    });
+  }
+
+  function nextSlide() { goToSlide(currentIndex + 1); }
+  function prevSlide() { goToSlide(currentIndex - 1); }
+
+  if (prevBtn) prevBtn.addEventListener('click', () => { prevSlide(); resetInterval(); });
+  if (nextBtn) nextBtn.addEventListener('click', () => { nextSlide(); resetInterval(); });
+
+  dots.forEach((dot, i) => {
+    dot.addEventListener('click', () => { goToSlide(i); resetInterval(); });
+  });
+
+  function startInterval() {
+    if (sliderInterval) clearInterval(sliderInterval);
+    sliderInterval = setInterval(nextSlide, 4000);
+  }
+
+  function resetInterval() {
+    clearInterval(sliderInterval);
+    startInterval();
+  }
+
+  const container = document.querySelector('.slider-container');
+  if (container) {
+    container.addEventListener('mouseenter', () => clearInterval(sliderInterval));
+    container.addEventListener('mouseleave', startInterval);
+    container.addEventListener('touchstart', () => clearInterval(sliderInterval));
+    container.addEventListener('touchend', startInterval);
+  }
+
+  startInterval();
+  goToSlide(0);
+}
+
+// ================================================================
+// 📅 دوال سلايدر المؤتمرات (نفس طريقة سكشن الصور)
+// ================================================================
+
+function initConferenceSlider() {
+  const track = document.getElementById('confTrack');
+  const slides = document.querySelectorAll('.conf-slide');
+  const dots = document.querySelectorAll('.cdot');
+  const prevBtn = document.getElementById('confPrev');
+  const nextBtn = document.getElementById('confNext');
+  let currentIndex = 0;
+  const totalSlides = slides.length;
+
+  if (totalSlides === 0) return;
+
+  function goToSlide(index) {
+    if (index < 0) index = totalSlides - 1;
+    if (index >= totalSlides) index = 0;
+    currentIndex = index;
+    track.style.transform = `translateX(-${index * 100}%)`;
+    dots.forEach((dot, i) => {
+      dot.classList.toggle('active', i === index);
+    });
+  }
+
+  function nextSlide() { goToSlide(currentIndex + 1); }
+  function prevSlide() { goToSlide(currentIndex - 1); }
+
+  if (prevBtn) prevBtn.addEventListener('click', () => { prevSlide(); resetConfInterval(); });
+  if (nextBtn) nextBtn.addEventListener('click', () => { nextSlide(); resetConfInterval(); });
+
+  dots.forEach((dot, i) => {
+    dot.addEventListener('click', () => { goToSlide(i); resetConfInterval(); });
+  });
+
+  function startConfInterval() {
+    if (confSliderInterval) clearInterval(confSliderInterval);
+    confSliderInterval = setInterval(nextSlide, 4000);
+  }
+
+  function resetConfInterval() {
+    clearInterval(confSliderInterval);
+    startConfInterval();
+  }
+
+  const container = document.querySelector('.conference-slider-container');
+  if (container) {
+    container.addEventListener('mouseenter', () => clearInterval(confSliderInterval));
+    container.addEventListener('mouseleave', startConfInterval);
+    container.addEventListener('touchstart', () => clearInterval(confSliderInterval));
+    container.addEventListener('touchend', startConfInterval);
+  }
+
+  startConfInterval();
+  goToSlide(0);
+}
+
+// ===== تشغيل الفيديو من سلايدر المؤتمرات =====
+function playConferenceVideo() {
+  const modal = document.getElementById('videoModal');
+  const video = document.getElementById('modalVideo');
+  if (video) {
+    video.load();
+    video.play();
+  }
+  modal.classList.add('active');
+}
+
+// ================================================================
+// 🏠 الصفحة الرئيسية
+// ================================================================
+
+function renderHome() {
+  let content = document.getElementById('mainContent');
+  content.innerHTML = `
+    <!-- ===== سلايدر الصور المتحركة (سكشن الصور) ===== -->
+    <div class="slider-container">
+      <div class="slider-track" id="sliderTrack">
+        <div class="slider-slide">
+          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600&h=400&fit=crop&crop=face" alt="الدكتورة صفاء علي" onerror="this.src='https://placehold.co/600x400/e83e8c/white?text=د.+صفاء+علي'">
+          <div class="slide-overlay">
+            <h3>الدكتورة صفاء علي محمد يوسف</h3>
+            <p>استشارية أمراض النساء والتوليد | دكتوراه سريرية | MRCOG</p>
+          </div>
+        </div>
+        <div class="slider-slide">
+          <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=600&h=400&fit=crop" alt="عيادة النساء والتوليد" onerror="this.src='https://placehold.co/600x400/ec4899/white?text=عيادة+النساء'">
+          <div class="slide-overlay">
+            <h3>عيادة متخصصة في النساء والتوليد</h3>
+            <p>أحدث التقنيات في رعاية الأمومة وصحة المرأة</p>
+          </div>
+        </div>
+        <div class="slider-slide">
+          <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=600&h=400&fit=crop" alt="الرعاية الصحية" onerror="this.src='https://placehold.co/600x400/f472b6/white?text=رعاية+صحية'">
+          <div class="slide-overlay">
+            <h3>رعاية صحية متكاملة</h3>
+            <p>خدمات طبية بأعلى معايير الجودة والتميز</p>
+          </div>
+        </div>
+      </div>
+      
+      <button class="slider-btn prev" id="sliderPrev"><i class="fas fa-chevron-right"></i></button>
+      <button class="slider-btn next" id="sliderNext"><i class="fas fa-chevron-left"></i></button>
+      
+      <div class="slider-dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+
+      <!-- الأزرار الشفافة -->
+      <div class="slider-actions">
+        <button class="slider-btn-action btn-appointment" onclick="navigate('appointment')">
+          <i class="fas fa-calendar-check"></i> حجز العيادة
+        </button>
+        <button class="slider-btn-action btn-online" onclick="navigate('online')">
+          <i class="fas fa-video"></i> كشف أون لاين
+        </button>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         📅 سلايدر المؤتمرات والفعاليات (نفس طريقة سكشن الصور)
+         ============================================================ -->
+    <div class="card" style="padding: 1rem;">
+      <div class="section-title" style="margin-top:0;">
+        <i class="fas fa-ticket-alt"></i> المؤتمرات والفعاليات
+      </div>
+      
+      <div class="conference-slider-container">
+        <div class="conf-track" id="confTrack">
+          
+          <!-- مؤتمر 1 -->
+          <div class="conf-slide">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&h=400&fit=crop" alt="المؤتمر العالمي للنساء والتوليد" onerror="this.src='https://placehold.co/600x400/e83e8c/white?text=مؤتمر'">
+            <div class="conf-overlay">
+              <h3>المؤتمر العالمي للنساء والتوليد</h3>
+              <p>دبي - الإمارات العربية المتحدة</p>
+              <span class="conf-tag">🏆 دولي</span>
+            </div>
+          </div>
+          
+          <!-- مؤتمر 2 -->
+          <div class="conf-slide">
+            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&h=400&fit=crop" alt="مؤتمر صحة المرأة في أفريقيا" onerror="this.src='https://placehold.co/600x400/ec4899/white?text=مؤتمر'">
+            <div class="conf-overlay">
+              <h3>مؤتمر صحة المرأة في أفريقيا</h3>
+              <p>نيروبي - كينيا</p>
+              <span class="conf-tag">🌍 إقليمي</span>
+            </div>
+          </div>
+          
+          <!-- مؤتمر 3 -->
+          <div class="conf-slide">
+            <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=600&h=400&fit=crop" alt="الملتقى السوداني لطب الأمومة" onerror="this.src='https://placehold.co/600x400/f472b6/white?text=مؤتمر'">
+            <div class="conf-overlay">
+              <h3>الملتقى السوداني لطب الأمومة</h3>
+              <p>الخرطوم - السودان</p>
+              <span class="conf-tag">🇸🇩 محلي</span>
+            </div>
+          </div>
+          
+          <!-- مؤتمر 4 -->
+          <div class="conf-slide">
+            <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=600&h=400&fit=crop" alt="مؤتمر الموجات فوق الصوتية" onerror="this.src='https://placehold.co/600x400/d63384/white?text=مؤتمر'">
+            <div class="conf-overlay">
+              <h3>مؤتمر الموجات فوق الصوتية المتقدمة</h3>
+              <p>القاهرة - مصر</p>
+              <span class="conf-tag">🔬 متخصص</span>
+            </div>
+          </div>
+          
+          <!-- فيديو -->
+          <div class="conf-slide">
+            <div class="conf-video-wrapper">
+              <video muted loop>
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-female-doctor-explaining-a-medical-procedure-32641-large.mp4" type="video/mp4">
+              </video>
+              <button class="video-play-btn" onclick="event.stopPropagation(); playConferenceVideo();">
+                <i class="fas fa-play"></i>
+              </button>
+              <div class="conf-overlay">
+                <h3>🎥 فيديو توعوي</h3>
+                <p>الدكتورة صفاء علي تشرح أحدث التقنيات الطبية</p>
+                <span class="conf-tag">▶️ شاهد الآن</span>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+        
+        <button class="conf-slider-btn prev-conf" id="confPrev"><i class="fas fa-chevron-right"></i></button>
+        <button class="conf-slider-btn next-conf" id="confNext"><i class="fas fa-chevron-left"></i></button>
+        
+        <div class="conf-slider-dots">
+          <span class="cdot active"></span>
+          <span class="cdot"></span>
+          <span class="cdot"></span>
+          <span class="cdot"></span>
+          <span class="cdot"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== بطاقة ترحيبية ===== -->
+    <div class="card gradient-primary">
+      <div class="card-header">
+        <div class="card-icon pink"><i class="fas fa-heartbeat"></i></div>
+        <div><h3>مرحباً بك في عيادة الدكتورة صفاء علي</h3><p class="subtitle">استشارية أمراض النساء والتوليد | دكتوراه سريرية | MRCOG</p></div>
+      </div>
+    </div>
+
+    <!-- ===== خدمات سريعة ===== -->
+    <div class="grid-3">
+      <div class="service-card" onclick="navigate('appointment')">
+        <div class="service-icon"><i class="fas fa-calendar-check"></i></div>
+        <div class="service-name">احجز موعداً</div>
+      </div>
+      <div class="service-card" onclick="navigate('online')">
+        <div class="service-icon"><i class="fas fa-video"></i></div>
+        <div class="service-name">كشف أون لاين</div>
+      </div>
+      <div class="service-card" onclick="navigate('videos')">
+        <div class="service-icon"><i class="fas fa-play-circle"></i></div>
+        <div class="service-name">فيديوهات</div>
+      </div>
+    </div>
+
+    <!-- ===== التعريف بالدكتورة ===== -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-icon pink"><i class="fas fa-user-md"></i></div>
+        <div><h3>الدكتورة صفاء علي محمد يوسف</h3><p class="subtitle">استشارية أولى - أمراض النساء والتوليد</p></div>
+      </div>
+      <p class="subtitle">حاصلة على زمالة الكلية الملكية البريطانية MRCOG، دكتوراه سريرية، ماجستير الموجات فوق الصوتية، مديرة عامة لمستشفى السعودي للولادة.</p>
+      <div class="grid-2" style="margin-top:0.5rem;">
+        <div><span class="badge badge-pink"><i class="fas fa-graduation-cap"></i> دكتوراه سريرية</span></div>
+        <div><span class="badge badge-pink"><i class="fas fa-crown"></i> MRCOG</span></div>
+        <div><span class="badge badge-pink"><i class="fas fa-wave-square"></i> ماجستير سونار</span></div>
+        <div><span class="badge badge-pink"><i class="fas fa-flask"></i> دبلوم العقم</span></div>
+      </div>
+    </div>
+
+    <!-- ===== المؤهلات الأكاديمية والخبرات ===== -->
+    <div class="collapsible-section">
+      <div class="collapsible-header" onclick="toggleCollapsible(this)"><span><i class="fas fa-graduation-cap"></i> المؤهلات الأكاديمية والخبرات</span><i class="fas fa-chevron-down"></i></div>
+      <div class="collapsible-content">
+        <div class="collapsible-content-inner">
+          <h4 style="color:var(--primary);">🎓 المؤهلات الأكاديمية</h4>
+          <div class="info-grid">
+            <div class="info-card"><h4>البكالوريوس</h4><p>MBBS – جامعة أم درمان (1998)</p></div>
+            <div class="info-card"><h4>الدكتوراة</h4><p>MD – المجلس السوداني (2016)</p></div>
+            <div class="info-card"><h4>MRCOG</h4><p>الكلية الملكية البريطانية (2010)</p></div>
+            <div class="info-card"><h4>الماجستير</h4><p>الموجات فوق الصوتية (2018)</p></div>
+          </div>
+          <h4 style="color:var(--primary); margin-top:1rem;">💼 الخبرات العملية</h4>
+          <div class="info-grid">
+            <div class="info-card"><h4>مستشارة أولى</h4><p>مستشفى السعودي (2016–حالياً)</p></div>
+            <div class="info-card"><h4>مديرة عامة</h4><p>مستشفى السعودي (2023–حالياً)</p></div>
+            <div class="info-card"><h4>أستاذة مساعدة</h4><p>جامعة النational (2020–حالياً)</p></div>
+            <div class="info-card"><h4>مستشارة</h4><p>مستشفى دريم (2016–2023)</p></div>
+          </div>
+          <div class="card gradient-success" style="margin-top:0.75rem; background:var(--success-bg);">
+            <p style="font-style:italic;">"أؤمن بأن الطب الناجح يدمج بين العلم الدقيق والرحمة. كل مريضة هي قصة فريدة تستحق الاهتمام."</p>
+            <p style="font-weight:700; margin-top:0.5rem;">— الدكتورة صفاء علي</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  `;
+  
+  setTimeout(() => {
+    initSlider();
+    initConferenceSlider();
+  }, 100);
+}
+
+// ================================================================
+// 🏥 صفحة اختيار العيادة
+// ================================================================
+
+function renderAppointmentList() {
+  let content = document.getElementById('mainContent');
+  content.innerHTML = `
+    <div class="card gradient-primary">
+      <div class="card-header">
+        <div class="card-icon pink"><i class="fas fa-calendar-alt"></i></div>
+        <div><h3>اختر العيادة المناسبة لك</h3><p class="subtitle">كل عيادة لها أيام عمل مختلفة</p></div>
+      </div>
+    </div>
+
+    <div class="clinic-section section-1">
+      <div class="clinic-header">
+        <div class="clinic-icon blue"><i class="fas fa-hospital"></i></div>
+        <div>
+          <div class="clinic-name">🏥 مستشفى الندى</div>
+          <span class="badge badge-blue"><i class="fas fa-map-marker-alt"></i> أمدرمان - حي العمدة</span>
+        </div>
+      </div>
+      <div class="clinic-details">
+        <p><i class="fas fa-calendar-alt"></i> <strong>أيام العمل:</strong> السبت - الإثنين - الأربعاء</p>
+        <p><i class="fas fa-clock"></i> <strong>الفترة:</strong> صباحاً</p>
+        <span class="clinic-schedule morning"><i class="fas fa-sun"></i> من 9:00 صباحاً</span>
+      </div>
+      <div class="clinic-contact">
+        <a href="tel:00249996705573" class="phone-link"><i class="fas fa-phone"></i> 00249996705573</a>
+        <a href="https://wa.me/249996705573" target="_blank" class="whatsapp-link"><i class="fab fa-whatsapp"></i> واتساب</a>
+      </div>
+      <button class="btn btn-primary" style="margin-top:10px;" onclick="navigate('appointment-1')">
+        <i class="fas fa-calendar-check"></i> احجز في مستشفى الندى
+      </button>
+    </div>
+
+    <div class="clinic-section section-2">
+      <div class="clinic-header">
+        <div class="clinic-icon green"><i class="fas fa-hospital"></i></div>
+        <div>
+          <div class="clinic-name">🏥 مستشفى التهامي</div>
+          <span class="badge badge-green"><i class="fas fa-map-marker-alt"></i> شارع الوادي - أفة 30</span>
+        </div>
+      </div>
+      <div class="clinic-details">
+        <p><i class="fas fa-calendar-alt"></i> <strong>أيام العمل:</strong> الأحد - الثلاثاء</p>
+        <p><i class="fas fa-clock"></i> <strong>الفترة:</strong> مساءً</p>
+        <span class="clinic-schedule evening"><i class="fas fa-moon"></i> من الساعة 3:00 مساءً</span>
+      </div>
+      <div class="clinic-contact">
+        <a href="tel:00249124798633" class="phone-link"><i class="fas fa-phone"></i> 00249124798633</a>
+        <a href="https://wa.me/249124798633" target="_blank" class="whatsapp-link"><i class="fab fa-whatsapp"></i> واتساب</a>
+      </div>
+      <button class="btn btn-success" style="margin-top:10px;" onclick="navigate('appointment-2')">
+        <i class="fas fa-calendar-check"></i> احجز في مستشفى التهامي
+      </button>
+    </div>
+
+    <div class="section-title"><i class="fas fa-list"></i> حجوزاتي السابقة</div>
+    <div id="directBookingsList"></div>
+  `;
+  loadDirectBookings();
+}
+
+// ================================================================
+// 📝 صفحة حجز عيادة محددة
+// ================================================================
+
+function renderClinicBooking(clinicType) {
+  const clinic = clinicDays[clinicType];
+  if (!clinic) {
+    navigate('appointment');
+    return;
+  }
+  
+  const isNada = clinicType === 'الندى';
+  const icon = isNada ? 'blue' : 'green';
+  const title = isNada ? 'مستشفى الندى' : 'مستشفى التهامي';
+  const location = isNada ? 'أمدرمان - حي العمدة' : 'شارع الوادي - أفة 30';
+  const days = clinic.daysNames.join(' - ');
+  const period = isNada ? 'صباحاً (من 9:00 ص)' : 'مساءً (من الساعة 3:00 م)';
+  const emoji = isNada ? '🌅' : '🌙';
+  
+  let content = document.getElementById('mainContent');
+  content.innerHTML = `
+    <div class="card gradient-primary">
+      <div class="card-header">
+        <div class="card-icon ${icon}"><i class="fas fa-hospital"></i></div>
+        <div><h3>🏥 ${title}</h3><p class="subtitle">${location}</p></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="clinic-details">
+        <p><i class="fas fa-calendar-alt"></i> <strong>أيام العمل:</strong> ${days}</p>
+        <p><i class="fas fa-clock"></i> <strong>الفترة:</strong> ${period}</p>
+        <span class="clinic-schedule ${isNada ? 'morning' : 'evening'}">${emoji} أيام العمل: ${days}</span>
+      </div>
+      <div class="clinic-contact" style="margin-top:8px;">
+        <a href="tel:${clinic.phone}" class="phone-link"><i class="fas fa-phone"></i> ${clinic.phone}</a>
+        <a href="https://wa.me/${clinic.phone}" target="_blank" class="whatsapp-link"><i class="fab fa-whatsapp"></i> واتساب</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3><i class="fas fa-pen"></i> بيانات الحجز</h3>
+      <p class="subtitle">املأ البيانات وسيتم توليد رقم حجز خاص بك</p>
+      
+      <label>الاسم الكامل</label>
+      <input type="text" id="directName" class="form-input" placeholder="الاسم الكامل">
+      
+      <label>رقم الواتساب</label>
+      <input type="tel" id="directPhone" class="form-input" placeholder="رقم الواتساب">
+      
+      <label>نوع الخدمة</label>
+      <select id="directService" class="form-input">
+        <option value="">نوع الخدمة</option>
+        <option>كشف طبي عام</option>
+        <option>سونار</option>
+        <option>متابعة حمل</option>
+        <option>استشارة خصوبة</option>
+        <option>تحضير للولادة</option>
+        <option>رعاية ما بعد الولادة</option>
+      </select>
+      
+      <label>التاريخ المطلوب</label>
+      <input type="date" id="directDate" class="form-input" onchange="checkDayAvailability('${clinicType}')">
+      
+      <div id="dayWarning" style="display:none; background: #fef3c7; color: #92400e; padding: 0.5rem 0.75rem; border-radius: 10px; font-size: 0.75rem; margin-bottom: 0.75rem;">
+        <i class="fas fa-exclamation-triangle"></i> 
+        ⚠️ هذا اليوم غير متاح للحجز في هذه العيادة. الأيام المتاحة: <strong>${days}</strong>
+      </div>
+      
+      <label>ملاحظات إضافية</label>
+      <textarea id="directNotes" class="form-input" rows="2" placeholder="أي معلومات إضافية تريد إضافتها"></textarea>
+      
+      <button class="btn btn-primary" id="submitBookingBtn" onclick="bookClinicAppointment('${clinicType}')">
+        <i class="fas fa-check-circle"></i> تأكيد الحجز
+      </button>
+    </div>
+
+    <div class="section-title"><i class="fas fa-list"></i> حجوزات ${title}</div>
+    <div id="clinicBookingsList"></div>
+  `;
+  
+  document.getElementById('directDate').value = new Date().toISOString().split('T')[0];
+  loadClinicBookings(clinicType);
+}
+
+// ================================================================
+// ✅ التحقق من اليوم
+// ================================================================
+
+function checkDayAvailability(clinicType) {
+  const date = document.getElementById('directDate').value;
+  const warning = document.getElementById('dayWarning');
+  const submitBtn = document.getElementById('submitBookingBtn');
+  
+  if (!date) return;
+  
+  const available = isDayAvailable(clinicType, date);
+  const days = getAvailableDays(clinicType);
+  
+  if (!available) {
+    warning.style.display = 'block';
+    warning.innerHTML = `<i class="fas fa-exclamation-triangle"></i> ⚠️ هذا اليوم غير متاح للحجز في هذه العيادة. الأيام المتاحة: <strong>${days.join(' - ')}</strong>`;
+    submitBtn.style.opacity = '0.5';
+    submitBtn.style.pointerEvents = 'none';
+    toast(`⚠️ هذا اليوم غير متاح. الأيام المتاحة: ${days.join(' - ')}`, 'warning');
+  } else {
+    warning.style.display = 'none';
+    submitBtn.style.opacity = '1';
+    submitBtn.style.pointerEvents = 'auto';
+  }
+}
+
+// ================================================================
+// 📋 دوال الحجز
+// ================================================================
+
+function bookClinicAppointment(clinicType) {
+  const clinic = clinicDays[clinicType];
+  if (!clinic) return;
+  
+  let name = document.getElementById('directName').value.trim();
+  let phone = formatPhone(document.getElementById('directPhone').value);
+  let service = document.getElementById('directService').value;
+  let date = document.getElementById('directDate').value;
+  let notes = document.getElementById('directNotes').value;
+  
+  if (!name || !phone || !service || !date) { 
+    toast('يرجى ملء جميع الحقول المطلوبة', 'error'); 
+    return; 
+  }
+  
+  if (phone.length < 9) {
+    toast('يرجى إدخال رقم هاتف صحيح', 'error');
+    return;
+  }
+  
+  if (!isDayAvailable(clinicType, date)) {
+    const days = getAvailableDays(clinicType);
+    toast(`⚠️ هذا اليوم غير متاح. الأيام المتاحة: ${days.join(' - ')}`, 'warning');
+    return;
+  }
+  
+  let bookingNumber = getNextBookingNumber();
+  let formattedNumber = formatBookingNumber(bookingNumber);
+  
+  let booking = {
+    id: Date.now(),
+    name, 
+    phone, 
+    service, 
+    date, 
+    notes,
+    clinicType: clinicType,
+    clinicName: clinic.name,
+    clinicPhone: clinic.phone,
+    bookingNumber: formattedNumber,
+    bookingSeq: bookingNumber,
+    createdAt: new Date().toISOString()
+  };
+  
+  directBookings.push(booking);
+  saveData();
+  
+  toast('✅ تم حجز موعدك بنجاح! رقم الحجز: ' + formattedNumber, 'success');
+  
+  let message = `مرحباً ${name}،\n\n✅ تم حجز موعدك في ${clinic.name} بنجاح.\n📋 رقم الحجز: ${formattedNumber}\n🏥 العيادة: ${clinic.name}\n🩺 الخدمة: ${service}\n📅 التاريخ: ${date}\n${notes ? '📝 ملاحظات: ' + notes + '\n' : ''}\n\nنتمنى لك دوام الصحة والعافية.`;
+  window.open(`https://wa.me/${clinic.phone}?text=${encodeURIComponent(message)}`, '_blank');
+  
+  document.getElementById('directName').value = '';
+  document.getElementById('directPhone').value = '';
+  document.getElementById('directService').value = '';
+  document.getElementById('directNotes').value = '';
+  document.getElementById('directDate').value = new Date().toISOString().split('T')[0];
+  
+  const warning = document.getElementById('dayWarning');
+  if (warning) warning.style.display = 'none';
+  
+  loadClinicBookings(clinicType);
+}
+
+// ================================================================
+// 📋 تحميل الحجوزات السابقة
+// ================================================================
+
+function loadClinicBookings(clinicType) {
+  let container = document.getElementById('clinicBookingsList');
+  if (!container) return;
+  
+  const clinicBookings = directBookings.filter(b => b.clinicType === clinicType);
+  
+  if (clinicBookings.length === 0) {
+    container.innerHTML = '<div class="card"><p class="subtitle" style="text-align:center;">لا توجد حجوزات سابقة في هذه العيادة</p></div>';
+    return;
+  }
+  
+  let recentBookings = [...clinicBookings].reverse().slice(0, 5);
+  container.innerHTML = recentBookings.map(b => `
+    <div class="card" style="margin-bottom:0.5rem;">
+      <span class="booking-number"><i class="fas fa-hashtag"></i> ${b.bookingNumber}</span>
+      <p><strong>${b.name}</strong> - ${b.service}</p>
+      <p class="subtitle"><i class="fas fa-calendar"></i> ${b.date}</p>
+    </div>
+  `).join('');
+}
+
+function loadDirectBookings() {
+  let container = document.getElementById('directBookingsList');
+  if (!container) return;
+  if (directBookings.length === 0) {
+    container.innerHTML = '<div class="card"><p class="subtitle" style="text-align:center;">لا توجد حجوزات سابقة</p></div>';
+    return;
+  }
+  let recentBookings = [...directBookings].reverse().slice(0, 5);
+  container.innerHTML = recentBookings.map(b => `
+    <div class="card" style="margin-bottom:0.5rem;">
+      <span class="booking-number"><i class="fas fa-hashtag"></i> ${b.bookingNumber}</span>
+      <p><strong>${b.name}</strong> - ${b.service}</p>
+      <p class="subtitle"><i class="fas fa-hospital"></i> ${b.clinicName || b.clinic || 'عيادة'}</p>
+      <p class="subtitle"><i class="fas fa-calendar"></i> ${b.date}</p>
+    </div>
+  `).join('');
+}
+
+// ================================================================
+// 🎬 باقي الدوال
+// ================================================================
+
+function renderOnline() {
+  let content = document.getElementById('mainContent');
+  if (!currentUser) {
+    content.innerHTML = `
+      <div class="card gradient-primary"><div class="card-header"><div class="card-icon pink"><i class="fas fa-video"></i></div><div><h3>خدمة الكشف أون لاين</h3><p class="subtitle">استشارات طبية عن بعد</p></div></div></div>
+      <div class="card"><p class="subtitle" style="color:var(--warning);">⚠️ يرجى تسجيل الدخول أولاً</p><button class="btn btn-primary" onclick="showLogin()"><i class="fas fa-sign-in-alt"></i> تسجيل الدخول للحجز</button></div>
+    `;
+    return;
+  }
+  let userBookings = onlineBookings.filter(b => b.userPhone === currentUser.phone);
+  content.innerHTML = `
+    <div class="card gradient-primary"><div class="card-header"><div class="card-icon pink"><i class="fas fa-video"></i></div><div><h3>خدمة الكشف أون لاين</h3><p class="subtitle">استشارات طبية عن بعد مع الدكتورة صفاء علي</p></div></div></div>
+    <div class="grid-2">
+      <div class="service-card"><div class="service-icon"><i class="fas fa-clock"></i></div><div class="service-name">توفير الوقت</div></div>
+      <div class="service-card"><div class="service-icon"><i class="fas fa-shield-alt"></i></div><div class="service-name">خصوصية تامة</div></div>
+      <div class="service-card"><div class="service-icon"><i class="fas fa-stethoscope"></i></div><div class="service-name">تشخيص دقيق</div></div>
+      <div class="service-card"><div class="service-icon"><i class="fas fa-calendar-alt"></i></div><div class="service-name">مواعيد مرنة</div></div>
+    </div>
+    <div class="card"><h3>📋 كيف تعمل الخدمة؟</h3><div class="grid-3" style="margin-top:0.75rem;"><div style="text-align:center;"><div style="background:var(--primary); width:35px; height:35px; border-radius:50%; display:inline-flex; align-items:center; justify-content:center; color:white;">1</div><span style="font-size:0.7rem;">اختر موعدك</span></div><div style="text-align:center;"><div style="background:var(--primary); width:35px; height:35px; border-radius:50%; display:inline-flex; align-items:center; justify-content:center; color:white;">2</div><span style="font-size:0.7rem;">احجز الاستشارة</span></div><div style="text-align:center;"><div style="background:var(--primary); width:35px; height:35px; border-radius:50%; display:inline-flex; align-items:center; justify-content:center; color:white;">3</div><span style="font-size:0.7rem;">تأكيد واتساب</span></div></div></div>
+    <div class="card"><h3>احجز استشارتك الآن</h3>
+      <input type="text" id="onlineName" class="form-input" placeholder="الاسم الكامل" value="${currentUser.name}">
+      <input type="tel" id="onlinePhone" class="form-input" placeholder="رقم الواتساب" value="${currentUser.phone}">
+      <select id="onlineService" class="form-input"><option value="">نوع الاستشارة</option><option>استشارة حمل</option><option>استشارة نسائية</option><option>استشارة خصوبة</option><option>استشارة ما بعد الولادة</option></select>
+      <input type="date" id="onlineDate" class="form-input">
+      <select id="onlineTime" class="form-input"><option value="">اختر الوقت</option><option>10:00 ص</option><option>11:00 ص</option><option>12:00 م</option><option>01:00 م</option><option>02:00 م</option><option>03:00 م</option><option>04:00 م</option><option>05:00 م</option></select>
+      <textarea id="onlineDetails" class="form-input" rows="2" placeholder="تفاصيل الحالة (اختياري)"></textarea>
+      <button class="btn btn-primary" onclick="bookOnlineConsultation()">تأكيد الحجز</button>
+    </div>
+    <div class="section-title"><i class="fas fa-history"></i> استشاراتي السابقة</div>
+    <div id="bookingsList">${userBookings.length === 0 ? '<div class="card"><p class="subtitle" style="text-align:center;">لا توجد استشارات سابقة</p></div>' : userBookings.map(b => '<div class="card" style="margin-bottom:0.5rem;"><span class="booking-number">رقم الحجز: ' + b.bookingNumber + '</span><div class="badge badge-pink">' + b.service + '</div><p><i class="fas fa-calendar"></i> ' + b.date + ' | ' + b.time + '</p></div>').join('')}</div>
+  `;
+  document.getElementById('onlineDate').value = new Date().toISOString().split('T')[0];
+}
+
+function bookOnlineConsultation() {
+  let name = document.getElementById('onlineName').value.trim();
+  let phone = formatPhone(document.getElementById('onlinePhone').value);
+  let service = document.getElementById('onlineService').value;
+  let date = document.getElementById('onlineDate').value;
+  let time = document.getElementById('onlineTime').value;
+  let details = document.getElementById('onlineDetails').value;
+  if (!name || !phone || !service || !date || !time) { toast('يرجى ملء جميع الحقول', 'error'); return; }
+  
+  let bookingNumber = getNextBookingNumber();
+  let formattedNumber = formatBookingNumber(bookingNumber);
+  
+  let booking = { 
+    id: Date.now(), 
+    name, phone, service, date, time, details, 
+    bookingNumber: formattedNumber,
+    bookingSeq: bookingNumber,
+    userPhone: currentUser.phone, 
+    createdAt: new Date().toISOString() 
+  };
+  onlineBookings.push(booking);
+  saveData();
+  toast('تم حجز استشارتك بنجاح! رقم الحجز: ' + formattedNumber, 'success');
+  
+  let message = `مرحباً ${name}،\n\n✅ تم حجز استشارتك أون لاين (${service}) في عيادة د. صفاء علي.\n📋 رقم الحجز: ${formattedNumber}\n📅 التاريخ: ${date}\n⏰ الوقت: ${time}\n\nسيتم التواصل معك في الموعد المحدد.\n\nشكراً لثقتك.`;
+  window.open(`https://wa.me/249${phone}?text=${encodeURIComponent(message)}`, '_blank');
+  
+  document.getElementById('onlineService').value = '';
+  document.getElementById('onlineTime').value = '';
+  document.getElementById('onlineDetails').value = '';
+  renderOnline();
+}
+
+function renderServices() {
+  let content = document.getElementById('mainContent');
+  content.innerHTML = `
+    <div class="card gradient-primary"><h3><i class="fas fa-star-of-life"></i> جميع الخدمات الطبية</h3><p class="subtitle">خدمات متخصصة بأعلى معايير الجودة</p></div>
+    <div class="grid-2">
+      <div class="service-card" onclick="navigate('consultation')"><div class="service-icon"><i class="fas fa-stethoscope"></i></div><div class="service-name">الاستشارات الطبية</div></div>
+      <div class="service-card" onclick="navigate('ultrasound')"><div class="service-icon"><i class="fas fa-wave-square"></i></div><div class="service-name">الموجات الصوتية</div></div>
+      <div class="service-card" onclick="navigate('pregnancy')"><div class="service-icon"><i class="fas fa-baby"></i></div><div class="service-name">خدمات الحمل</div></div>
+      <div class="service-card" onclick="navigate('ivf')"><div class="service-icon"><i class="fas fa-vial"></i></div><div class="service-name">التلقيح الصناعي</div></div>
+      <div class="service-card" onclick="navigate('delivery')"><div class="service-icon"><i class="fas fa-baby-carriage"></i></div><div class="service-name">الولادة</div></div>
+      <div class="service-card" onclick="navigate('icsi')"><div class="service-icon"><i class="fas fa-microscope"></i></div><div class="service-name">الحقن المجهري</div></div>
+      <div class="service-card" onclick="navigate('fetal-clinic')"><div class="service-icon"><i class="fas fa-fetus"></i></div><div class="service-name">عيادة طب الجنين</div></div>
+      <div class="service-card" onclick="navigate('critical-pregnancy')"><div class="service-icon"><i class="fas fa-exclamation-triangle"></i></div><div class="service-name">الحمل الحرج</div></div>
+      <div class="service-card" onclick="navigate('laparoscopy')"><div class="service-icon"><i class="fas fa-cut"></i></div><div class="service-name">جراحة المناظير</div></div>
+      <div class="service-card" onclick="navigate('postpartum')"><div class="service-icon"><i class="fas fa-hand-holding-heart"></i></div><div class="service-name">الرعاية بعد الولادة</div></div>
+      <div class="service-card" onclick="navigate('education')"><div class="service-icon"><i class="fas fa-chalkboard-teacher"></i></div><div class="service-name">التثقيف والتوجيه</div></div>
+      <div class="service-card" onclick="navigate('videos')"><div class="service-icon"><i class="fas fa-play-circle"></i></div><div class="service-name">مكتبة الفيديوهات</div></div>
+      <div class="service-card" onclick="navigate('blog')"><div class="service-icon"><i class="fas fa-newspaper"></i></div><div class="service-name">المدونة</div></div>
+      <div class="service-card" onclick="navigate('appointment')"><div class="service-icon"><i class="fas fa-calendar-alt"></i></div><div class="service-name">حجز موعد</div></div>
+    </div>
+  `;
+}
+
+function renderVideos() {
+  let content = document.getElementById('mainContent');
+  content.innerHTML = `
+    <div class="card gradient-primary"><h3><i class="fas fa-play-circle"></i> مكتبة الفيديوهات التوعوية</h3><p class="subtitle">فيديوهات تثقيفية في صحة المرأة</p></div>
+    <div class="grid-2">
+      <div class="video-card" onclick="playVideo()"><div class="video-thumb"><i class="fas fa-play-circle" style="font-size:3rem; color:var(--primary);"></i></div><div class="video-info"><h4>نصائح للحمل الصحي</h4><p>تعرفي على أهم النصائح للحفاظ على صحتك</p></div></div>
+      <div class="video-card" onclick="playVideo()"><div class="video-thumb"><i class="fas fa-play-circle" style="font-size:3rem; color:var(--primary);"></i></div><div class="video-info"><h4>التحضير للولادة</h4><p>مراحل الولادة الطبيعية وكيفية التحضير</p></div></div>
+      <div class="video-card" onclick="playVideo()"><div class="video-thumb"><i class="fas fa-play-circle" style="font-size:3rem; color:var(--primary);"></i></div><div class="video-info"><h4>العناية بعد الولادة</h4><p>أهم النصائح للعناية بالأم والمولود</p></div></div>
+      <div class="video-card" onclick="playVideo()"><div class="video-thumb"><i class="fas fa-play-circle" style="font-size:3rem; color:var(--primary);"></i></div><div class="video-info"><h4>فحوصات ما قبل الزواج</h4><p>دليلك الشامل للفحوصات الطبية الضرورية</p></div></div>
+      <div class="video-card" onclick="playVideo()"><div class="video-thumb"><i class="fas fa-play-circle" style="font-size:3rem; color:var(--primary);"></i></div><div class="video-info"><h4>التغذية السليمة للحامل</h4><p>أهم العناصر الغذائية لنمو الجنين</p></div></div>
+      <div class="video-card" onclick="playVideo()"><div class="video-thumb"><i class="fas fa-play-circle" style="font-size:3rem; color:var(--primary);"></i></div><div class="video-info"><h4>تمارين ما بعد الولادة</h4><p>تمارين آمنة لاستعادة اللياقة</p></div></div>
+    </div>
+  `;
+}
+
+function playVideo() {
+  let modal = document.getElementById('videoModal');
+  let video = document.getElementById('modalVideo');
+  video.querySelector('source').src = 'https://assets.mixkit.co/videos/preview/mixkit-female-doctor-explaining-a-medical-procedure-32641-large.mp4';
+  video.load();
+  modal.classList.add('active');
+}
+
+function closeVideoModal() {
+  let modal = document.getElementById('videoModal');
+  let video = document.getElementById('modalVideo');
+  if (video) video.pause();
+  if (modal) modal.classList.remove('active');
+}
+
+function renderBlog() {
+  let content = document.getElementById('mainContent');
+  content.innerHTML = `
+    <div class="card gradient-primary"><h3><i class="fas fa-newspaper"></i> المدونة الطبية</h3><p class="subtitle">أحدث المقالات والنصائح الطبية</p></div>
+    <div class="card" id="blog1"><h4>فوائد الرضاعة الطبيعية للأم والطفل</h4><p class="subtitle">نشر في 15 مارس 2025</p><p>الرضاعة الطبيعية توفر تغذية مثالية للطفل وتعزز المناعة...</p><button class="btn btn-outline btn-sm read-more-btn" data-blog="blog1">قراءة المزيد</button><div class="full-content"><p>الرضاعة الطبيعية هي أفضل هدية يمكن للأم تقديمها لطفلها. تحتوي حليب الأم على جميع العناصر الغذائية التي يحتاجها الطفل خلال الأشهر الستة الأولى من حياته، بالإضافة إلى الأجسام المضادة التي تحميه من الأمراض.</p><p class="mt-2">كما أن الرضاعة الطبيعية تقوي الرابط العاطفي بين الأم والطفل، وتقلل من خطر الإصابة بسرطان الثدي والمبيض لدى الأم.</p></div></div>
+    <div class="card" id="blog2"><h4>كيف تتعاملين مع غثيان الصباح خلال الحمل؟</h4><p class="subtitle">نشر في 10 مارس 2025</p><p>نصائح فعالة للتخفيف من غثيان الصباح خلال الأشهر الأولى...</p><button class="btn btn-outline btn-sm read-more-btn" data-blog="blog2">قراءة المزيد</button><div class="full-content"><p>غثيان الصباح هو أحد الأعراض الشائعة في بداية الحمل، ويصيب حوالي 70-80% من الحوامل. للتخفيف من حدته، يوصى بتناول وجبات صغيرة ومتكررة، وتجنب الأطعمة الدهنية والحارة.</p><p class="mt-2">ينصح بتناول البسكويت المالح قبل النهوض من السرير، وشرب الزنجبيل أو النعناع لتخفيف الغثيان.</p></div></div>
+    <div class="card" id="blog3"><h4>أحدث تقنيات متابعة الحمل</h4><p class="subtitle">نشر في 5 مارس 2025</p><p>اكتشفي أحدث التقنيات والفحوصات المستخدمة في متابعة الحمل...</p><button class="btn btn-outline btn-sm read-more-btn" data-blog="blog3">قراءة المزيد</button><div class="full-content"><p>شهدت السنوات الأخيرة تطوراً كبيراً في تقنيات متابعة الحمل، مثل السونار رباعي الأبعاد الذي يقدم صوراً واضحة للجنين، وفحوصات الدم الجديدة التي يمكنها الكشف عن خطر الإجهاض المبكر.</p><p class="mt-2">أصبحت فحوصات الجينات متاحة بشكل أوسع، مما يسمح بالكشف عن الأمراض الوراثية في مراحل مبكرة.</p></div></div>
+  `;
+  document.querySelectorAll('.read-more-btn').forEach(btn => {
+    btn.addEventListener('click', function() {
+      let blogId = this.getAttribute('data-blog');
+      let fullContent = document.querySelector('#' + blogId + ' .full-content');
+      fullContent.classList.toggle('show');
+      this.textContent = fullContent.classList.contains('show') ? 'إخفاء' : 'قراءة المزيد';
+    });
+  });
+}
+
+function renderNews() {
+  let content = document.getElementById('mainContent');
+  content.innerHTML = `
+    <div class="card gradient-primary"><h3><i class="fas fa-newspaper"></i> آخر الأخبار</h3><p class="subtitle">أحدث أخبار وفعاليات العيادة</p></div>
+    <div class="card"><h4>افتتاح عيادة جديدة للكشف المبكر عن سرطان الثدي</h4><p class="subtitle">1 أبريل 2025</p><p>نعلن عن افتتاح عيادة متخصصة للكشف المبكر عن سرطان الثدي بأحدث أجهزة الماموجرام الرقمي.</p></div>
+    <div class="card"><h4>ندوة توعوية عن صحة المرأة في المجتمع</h4><p class="subtitle">20 مارس 2025</p><p>ستقيم الدكتورة صفاء علي ندوة توعوية مجانية عن صحة المرأة في مركز المجتمع المحلي.</p></div>
+    <div class="card"><h4>انضمام الدكتورة صفاء لهيئة تدريس جامعة النational</h4><p class="subtitle">10 فبراير 2025</p><p>تم تعيين الدكتورة صفاء علي كأستاذة مساعدة في كلية الطب بجامعة النational.</p></div>
+  `;
+}
+
+function renderProfile() {
+  let content = document.getElementById('mainContent');
+  if (!currentUser) {
+    content.innerHTML = `<div class="card" style="text-align:center;"><div style="font-size:3rem;"><i class="fas fa-lock-open"></i></div><h3>مرحباً بك</h3><p class="subtitle">سجل دخولك للاستفادة من جميع الخدمات</p></div><button class="btn btn-primary" onclick="showLogin()">تسجيل الدخول</button><button class="btn btn-outline" onclick="showRegister()">إنشاء حساب جديد</button>`;
+    return;
+  }
+  content.innerHTML = `
+    <div class="card gradient-primary" style="text-align:center;"><div style="font-size:3rem;"><i class="fas fa-user-circle"></i></div><h2>${currentUser.name}</h2><p><i class="fab fa-whatsapp"></i> ${currentUser.phone}</p><span class="badge badge-pink">عميل مميز</span></div>
+    <div class="grid-3"><div class="service-card" onclick="navigate('online')"><div class="service-icon"><i class="fas fa-video"></i></div><div class="service-name">استشاراتي</div></div><div class="service-card" onclick="navigate('appointment')"><div class="service-icon"><i class="fas fa-calendar"></i></div><div class="service-name">احجز</div></div><div class="service-card" onclick="navigate('videos')"><div class="service-icon"><i class="fas fa-play"></i></div><div class="service-name">فيديوهات</div></div></div>
+    <button class="btn btn-outline" onclick="navigate('online')"><i class="fas fa-video"></i> استشاراتي</button>
+    <button class="btn btn-outline" onclick="navigate('appointment')"><i class="fas fa-calendar-alt"></i> حجز موعد</button>
+    <button class="btn btn-danger" onclick="logout()">تسجيل الخروج</button>
+  `;
+}
+
+// ================================================================
+// 🔧 دوال عامة
+// ================================================================
+
+function toggleCollapsible(header) {
+  let content = header.nextElementSibling;
+  let icon = header.querySelector('i:last-child');
+  content.classList.toggle('open');
+  if (content.classList.contains('open')) {
+    icon.classList.remove('fa-chevron-down');
+    icon.classList.add('fa-chevron-up');
+  } else {
+    icon.classList.remove('fa-chevron-up');
+    icon.classList.add('fa-chevron-down');
+  }
+}
+
+function openWhatsApp() { 
+  window.open('https://wa.me/249912398583', '_blank'); 
+}
+
+function toggleDarkMode() {
+  document.body.classList.toggle('dark-mode');
+  let icon = document.getElementById('darkModeIcon');
+  if (document.body.classList.contains('dark-mode')) {
+    icon.classList.replace('fa-moon', 'fa-sun');
+    localStorage.setItem('safaa_darkMode', 'enabled');
+  } else {
+    icon.classList.replace('fa-sun', 'fa-moon');
+    localStorage.setItem('safaa_darkMode', 'disabled');
+  }
+}
+
+// ================================================================
+// 🚀 بدء التشغيل
+// ================================================================
+
+function init() {
+  if (localStorage.getItem('safaa_darkMode') === 'enabled') document.body.classList.add('dark-mode');
+  
+  document.querySelectorAll('.nav-item').forEach(btn => {
+    btn.addEventListener('click', () => navigate(btn.getAttribute('data-page'), true));
+  });
+  
+  updateUIForUser();
+  navigate('home', false);
+}
+
+document.addEventListener('DOMContentLoaded', init);
+</script>
+</body>
+</html>
